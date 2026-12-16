@@ -1,0 +1,13 @@
+{
+  "name": "free-device-internet-directory",
+  "version": "1.0.0",
+  "description": "Free and low-cost device, internet, and digital-literacy directory for Indiana residents",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "verify-links": "node scripts/verify-links.js"
+  },
+  "keywords": ["digital-divide", "indiana", "free-devices", "internet-assistance", "digital-literacy"],
+  "author": "Asdale Dynamics, LLC",
+  "license": "MIT"
+}
