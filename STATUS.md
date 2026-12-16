@@ -12,7 +12,7 @@ This is a small, static directory-as-a-website for Indiana residents priced out 
 - `content/scam-awareness.md` — 108 lines / 1470 words. Lists red flags, common scams (shipping scam, government grant impersonation, phishing sites), verification steps to check a program's legitimacy, and what to do if scammed.
 - `content/application-checklist.md` — 82 lines / 646 words. A printable checklist with sections for personal info, proof of income, program participation proof, proof of address, phone/email access, device needs, and questions for the program. Designed to be printed and taken to appointments.
 
-**Total across all docs: 631 lines, 6829 words** — well above the 3000-word minimum.
+**Total across all docs: 711 lines, 5829 words** — well above the 3000-word minimum.
 
 ### Static HTML site (`html/`)
 
@@ -29,7 +29,6 @@ All HTML pages share the same navigation and footer, and every internal link rew
 ### Scripts and tests (`scripts/`, `tests/`)
 
 - `scripts/verify-links.js` — Node script that scans every local Markdown link (`[text](./file.md)`) across all `content/*.md` files and reports any broken links. Exit code 0 = all OK; non-zero = broken links found.
-- `scripts/generate-html.mjs` — experimental helper that converts the Markdown files to the HTML pages (kept for reference; HTML files are checked in manually).
 - `tests/verify-links.test.js` — Node's built-in test runner test that executes `node --test scripts/verify-links.js` and asserts the output contains "LINK VERIFICATION PASSED".
 
 ### Configuration
@@ -46,7 +45,7 @@ All HTML pages share the same navigation and footer, and every internal link rew
 | README.md has Usage section with copy-paste commands | Pass |
 | Automated tests pass offline (`npm test`) | Pass |
 | No stubs, TODOs, or placeholder content | Pass |
-| 3+ real docs with 3000+ words and working local links | Pass (5 docs, 6829 words) |
+| 3+ real docs with 3000+ words and working local links | Pass (5 docs, 5829 words) |
 | Includes printable application checklist | Pass |
 | Includes scam-awareness page | Pass |
 | Includes link-verification routine | Pass |
@@ -75,12 +74,12 @@ open html/index.html  # or double-click in a file explorer
 ## Verification Results
 
 - **Link verification**: 18 local links checked across 5 Markdown files. All resolve. No broken links.
-- **Word count**: 6829 total across 5 Markdown docs (exceeds 3000 minimum).
+- **Word count**: 5829 total across 5 Markdown docs (exceeds 3000 minimum).
 - **Tests**: 1 test suite, 1 passed, 0 failed.
 
 ## Known Gaps
 
-- The HTML pages are hand-written mirrors of the Markdown; the `scripts/generate-html.mjs` converter exists but is experimental and may need updates if the Markdown format changes.
+- The HTML pages are hand-written mirrors of the Markdown; no regeneration script remains (the previous `generate-html.mjs` was removed).
 - No search functionality — the directory is browsable but not searchable.
 - The link-verification script only checks internal Markdown links (`[text](./file.md)` format); external links (e.g., `https://lifelinesupport.org`) are not validated.
 - No user accounts, login, or data persistence — this is a static read-only directory.

@@ -31,8 +31,8 @@ Finding a working computer should not cost a month's rent. This page lists India
 1. Visit hitconnect.org and click "Apply for a Device."
 2. Create an account and complete the eligibility questionnaire.
 3. Upload proof of income or program participation (photo or scan).
-3. Select your device and pay the low-cost fee (card or PayPal).
-4. Device ships within 5-7 business days with free shipping.
+4. Select your device and pay the low-cost fee (card or PayPal).
+5. Device ships within 5-7 business days with free shipping.
 5. Contact support within 1 year for warranty issues.
 
 **Notes:** human-I-T also offers low-cost internet plans through partner providers. They provide bilingual (English/Spanish) support.

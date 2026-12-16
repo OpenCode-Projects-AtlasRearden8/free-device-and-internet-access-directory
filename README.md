@@ -15,7 +15,7 @@ Contents:
 - `content/application-checklist.md` — a printable checklist to gather documents before applying.
 - `html/` — static HTML versions of every page plus a small stylesheet.
 - `scripts/verify-links.js` — a link-verification routine that checks every local link in the Markdown files.
-- `scripts/generate-html.mjs` — a helper to regenerate the HTML pages from the Markdown (optional).
+- `html/` — static HTML versions of every page plus a small stylesheet.
 
 ## Usage
 
